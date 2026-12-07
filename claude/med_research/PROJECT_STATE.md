@@ -2,6 +2,19 @@
 
 Last updated: 2026-11-08 by Codex.
 
+## SESSION UPDATE — 2026-12-04 (daughter daycare vaccine reference)
+
+- New side topic: `child_daycare/daycare_vaccine_reference.md`. Daughter DOB 2024-08-12; licensed
+  child care center (California). Hooman is unsure of her actual vaccination history and asked only
+  for what an on-schedule child would have received; he explicitly deferred official records.
+- VERIFIED live (CDPH, 2026-12-04): age 18 mo–5 y child care entry requires 3 IPV, 4 DTaP, 3 HepB,
+  1 varicella, plus 1 MMR and 1 Hib on/after the 1st birthday. CA requirements unchanged despite
+  federal changes. The document's dates are schedule targets, explicitly not administration dates.
+- Added §4 (zero-vaccine catch-up scenario): VERIFIED against CDC catch-up Table 2 + 17 CCR §6035
+  Table C. Visits from example Day 0 2026-12-07: 12-07, 2027-01-04, 02-01, 03-29 (HepB #3,
+  optional merge), ~08-02 (DTaP #4, finishes requirement). Conditional admission possible
+  right after Visit 1.
+
 ## SESSION UPDATE — 2026-11-08 (new Adobe layoff / TN / AOS contingency)
 
 - New canonical workstream: `employment_aos_contingency/SUMMARY.md`.

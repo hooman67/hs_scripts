@@ -91,6 +91,7 @@ med_research/
 ├── requirement/           # what is ACTUALLY required (vaccine list, I-693 edition, COVID status)
 ├── exemptions/            # the exemption doors: titers, contraindication, I-601 waiver, refusal
 ├── civil_surgeon/         # finding/vetting a civil surgeon; discretion & form mechanics
+├── child_daycare/         # daughter's CA child care vaccine requirements (on-schedule reference)
 └── data/                  # saved source PDFs, screenshots, form copies (dated)
 ```
 

@@ -3,6 +3,30 @@
 **Last updated:** 2026-11-12
 **Status:** Portfolio implementation and targeted sleeve reviews in progress
 
+## MSFT/GOOGL cheapness check and In the Money podcast picks research — 2026-12-05
+
+- **[RESEARCH ONLY; NO TRADES; AWAITING HOOMAN REVIEW]** MSFT ($450) and GOOGL ($285.39) are both **FAIR, not cheap**. Clear-buy gates are about MSFT $395–420 and GOOGL $235–255. Evidence: `/Users/ana.rodrigues/Desktop/hooman/hs_scripts/claude/fin_research/portfolio/research/msft_googl_cheapness_2026-12/SUMMARY.md`.
+- 27 *In the Money* episodes (after Build Canada, Oct 15) were transcribed and every pick deep-dived. SHORTLIST, each behind its gate: **GIB.A** ≤C$126, **AGF.B** ≤C$16 (needs a small-cap exception), **ELIS.PA** ≤€26 (swap only), **PEY** ≤C$25, **LRCX** (valuation review only, about $2.4k of room funded from JQUA). Full synthesis: `/Users/ana.rodrigues/Desktop/hooman/hs_scripts/claude/fin_research/portfolio/research/inthemoneypod_picks/SUMMARY.md`.
+- Open: Hooman to decide on any shortlist proposal. Confirm whether any GOOGL was bought between Sep 30 and Nov 29 before relying on the Oct 30 loss.
+
+## November 19 VGIT fill recorded — 2026-11-20
+
+- **[EXECUTED BY USER; LIVE VERIFIED]** November 19, 15:43 ET: bought **60 `VGIT` at US$57.265** (US$57.27 Day limit), gross **US$3,435.90**. It was missing from the earlier November 19–20 update and is recorded once here.
+- Account recorded as **Ameritrade/Schwab** (existing VGIT account; same broker batch as the other November 19–20 fills). Correct this if the purchase was in another account.
+- Live aggregate: **VGIT 323 / US$18,443.7962 basis / US$57.1015362229 average**. Only `FR_Portfolio` row 132 shares, average cost and fallback price changed; targets, cash/SGOV proxy and protected E1:K23 notes verified unchanged. Fees not supplied; gross fill used.
+- At the US$57.67 close, Treasuries are about **US$18,627 / ~3.0% versus 5% target**, approximately **US$12k short** (approximate; total portfolio rises by the same added value). Private evidence: `/Users/ana.rodrigues/.local/share/fin-check/20261120_vgit_update/verified.json`.
+
+## November 19–20 Ameritrade/Schwab fills completed — 2026-11-20
+
+- **[EXECUTED BY USER; LIVE VERIFIED]** All six fills below are Ameritrade/Schwab. The November 18 buys (47 GLDM at US$74.0674 and 64 SLVR at US$39.58) were already recorded and were not duplicated.
+- **November 19, 15:46 ET:** bought 35 GLDM at **US$72.415**, gross **US$2,534.525**; bought 65 SLVR at **US$37.815**, gross **US$2,457.975**.
+- **November 20:** sold all 59.1665 XOM at **US$160.3702**, 10:07 ET; bought 60 GLDM at **US$70.0299**, 10:23 ET; bought 100 SLVR at **US$36.2828**, 10:24 ET; bought 13 NVDA at **US$137.945**, 10:27 ET. These are actual fill prices, not limits or subsequent marks.
+- Live aggregates: **GLDM 190 / US$14,000.8468 basis / US$73.6886673684 average**; **SLVR 229 / US$8,619.375 basis / US$37.6391921397 average**; **NVDA 49 / US$7,962.143 basis / US$162.4927142857 average**. NVDA retains its existing Questrade holdings plus the separate new Ameritrade lot.
+- XOM is **closed, zero shares**. Gross proceeds **US$9,488.5434383**, recorded prior basis **US$7,072.53**, provisional realized price gain **US$2,416.0134383** before unreported fees/tax-lot adjustments. This actual sale supersedes the earlier proposed higher-price XOM exit; no unreported order status is inferred.
+- The new NVDA lot has **13 shares / US$1,793.285 basis**. Apply the existing one-month turnaround rule to this lot: review by **December 20, 2026**, profit-taking around **US$190–$200** if reached. December 20 is Sunday; review before the December 18 close. This records the standing rule, not an automatic liquidation or new brokerage order.
+- User-confirmed manual cash/SGOV convention preserved: no inferred cash adjustment or SGOV sale. All other Sheet cells, all targets and protected E1:K23 notes verified unchanged. Fees not supplied; bases above use gross fills. The six fills imply **US$5,127.3155617 net cash use** before fees, which is informational and was not applied to the cash proxy.
+- **Next exact step:** run fin-check from the updated live holdings. Gold reconciliation remains complete; larger GLDM/SLVR holdings change allocation capacity, not accepted targets. Private transaction evidence: `/Users/ana.rodrigues/.local/share/fin-check/20261120_trade_update/verified.json`.
+
 ## November 18 LULU/GLDM/SLVR updates completed — 2026-11-18
 
 - **[CONFIRMED BY USER; LIVE PURCHASE UPDATES VERIFIED]** Both November 18 purchases were in **Ameritrade/Schwab**. The earlier pending-account entry below records the interim state and is resolved by this completion.
