@@ -117,3 +117,15 @@ checkpoint, and mark it complete only after its document addition is verified. A
 adds to that list rather than replacing unfinished questions. Keep chat quiet: do not post the
 answers, progress notes or routine completion notices. Ask only if missing context is genuinely
 needed to place or answer a question. Other conversation requests may still be answered in chat.
+
+## Math notation in explanations
+
+Hooman's instruction, 2026-12-13: write math the same way every time, matching NumPy. Never
+write two symbols side by side to mean a product (`AB`, `x_bᵀ E x_a`), and never use `x` or `×`
+as an operator.
+
+- `a · b`: dot product of two vectors (one number).
+- `A @ B`: matrix multiplication, including matrix @ vector (row · column), as in NumPy;
+  write `x_b @ E @ x_a`, not `x_bᵀ E x_a`.
+- `cross(a, b)`: cross product of two 3D vectors, as in `np.cross`.
+- `a * b`: ordinary scalar multiplication.
