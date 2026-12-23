@@ -2,6 +2,7 @@
 - [user_citizenship.md](user_citizenship.md) — Hooman is a Canadian citizen (not a US person); works at Adobe but US-person rules (OFAC/sanctions) don't bind him. Confirm before assuming US status.
 - [feedback_no_ls.md](feedback_no_ls.md) — Don't ask permission for read-only exploratory commands
 - [feedback_full_working_links.md](feedback_full_working_links.md) — Always give complete, working URLs (never truncate); Confluence needs the full title slug after the page ID, not the ID-only path
+- [feedback_learning_style.md](feedback_learning_style.md) — Teaching/explaining/study material for Hooman: big picture first, then one detail at a time (problem first, then how it fits); reuse his known patterns (deque BFS, his DSU) over shorter new idioms.
 - [feedback_full_file_paths.md](feedback_full_file_paths.md) — Always render local file references as plain text in a code block so the complete absolute path remains visible; Markdown links may be collapsed by the renderer
 - [feedback_upload_html_to_s3.md](feedback_upload_html_to_s3.md) — Always upload HTML reports/galleries to the appropriate Foundry S3 bucket using `/render-s3-gallery` conventions and return a clickable foundry-aws-corp URL; do not hand off only a local HTML file
 - [feedback_make_blockers_obvious.md](feedback_make_blockers_obvious.md) — When blocked on access (tokens/creds/files), surface it as the FIRST line of the message, use AskUserQuestion, pre-check access first. Don't bury blockers in status updates.

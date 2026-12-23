@@ -129,3 +129,21 @@ as an operator.
   write `x_b @ E @ x_a`, not `x_bᵀ E x_a`.
 - `cross(a, b)`: cross product of two 3D vectors, as in `np.cross`.
 - `a * b`: ordinary scalar multiplication.
+
+## How Hooman learns: explanations, teaching and study material
+
+Hooman's instruction, 2026-12-23. Apply in every project whenever explaining or teaching something,
+or writing anything he will review and learn from (tutorials, write-ups, solutions, study docs).
+
+1. **Big picture first, then one detail at a time.** He remembers patterns and connections, not
+   loose facts. Start with a complete overview that has few details and shows how the large pieces
+   fit together. Then add details one by one. For each, first state the problem it solves or the
+   improvement it makes, then show how it does that and where it fits in the picture.
+2. **Reuse what he already knows.** Build new material from patterns, templates and tools he
+   already uses, written the way he writes them (for example: BFS with `collections.deque` and
+   `popleft()`; his `DSU` class; an explicit `if key not in d` check). When a familiar piece appears
+   inside a larger solution, write it exactly as he knows it and name it ("this is the BFS
+   template"). Prefer a few extra familiar lines over a shorter idiom he would have to learn
+   (for example `setdefault`, iterating a growing list as a queue, `iter`/`next`). Introduce a new
+   construct only when it's really needed, and then present it as a new piece with its own reason.
+3. Before writing, check his existing code and notes for the version he already knows.
