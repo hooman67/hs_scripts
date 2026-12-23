@@ -3,6 +3,56 @@
 **Last updated:** 2026-11-12
 **Status:** Portfolio implementation and targeted sleeve reviews in progress
 
+## 2027 theme reallocation plan — 2026-12-12
+
+- **[USER THESES RECORDED; RESEARCH NOT STARTED]** Hooman's priorities, recorded in `DECISIONS.md` 2026-12-12:
+  - MSFT at the right price in the next buys;
+  - more AI-assisted drug discovery;
+  - more electricity generation plus its build-out (copper, steel, transformers, grid equipment);
+  - less general AI exposure (GOOGL/AMZN possible exceptions);
+  - funding mainly from the 15% Global equity core target.
+- **Next exact step:** Wave 1 started 2026-12-12. Four background agents are writing `research/theme_reallocation_2027/data/wave1_{drug_discovery,generation,grid,materials}.md`. When all four finish, synthesize them into `/Users/ana.rodrigues/Desktop/hooman/hs_scripts/claude/fin_research/portfolio/research/theme_reallocation_2027/SUMMARY.md` §3. That synthesis should cover: targets within the ≤6-point equity-core budget, copper at 4%, grid at ≥2.5%, the Utilities keep/cut call, vehicles, gates and a red team. Then present it to Hooman. If an agent died, re-run only its stream. Scoping answers are recorded in `DECISIONS.md` 2026-12-12. No targets changed in `FR_Portfolio`; no trades.
+- **Update 2026-12-12 — [WAVE 2 SYNTHESIS DONE; AWAITING HOOMAN APPROVAL]** All four Wave 1 streams finished; the synthesis is in `/Users/ana.rodrigues/Desktop/hooman/hs_scripts/claude/fin_research/portfolio/research/theme_reallocation_2027/SUMMARY.md` §3. The proposal uses 4.5 core points (core 15% → 10.5%):
+  - Grid 1.5% → 3.0%;
+  - new IPP sleeve 2.0% (VST/CEG/BEPC);
+  - Utilities 2.5% → 2.0%;
+  - drug discovery 1.5% on top of Healthcare (AZN/RHHBY, plus SDGR gated);
+  - copper 4% (COPX/COP.U/FCX/LUN).
+  The power complex would be ~10.5%, above the 7.5% cap. Starters total ≈ $18.7k. The IVN starter suggested in chat on Dec 11 is withdrawn (wait for Feb 2027 results). **Next exact step:** get Hooman's answers to §3.7 (the five decisions: cap, healthcare inside/on top, the 1.5-point reserve, which starters, live-sheet target edit). Then record the confirmed items in `DECISIONS.md` and, only if approved, update the `FR_Portfolio` targets.
+- **Update 2026-12-15 — [USER CONFIRMED: VPU 2.0%, grid 3.0%; WAVE 2 DEEP DIVES RUNNING]**
+  - Hooman confirmed both targets; they are recorded in `DECISIONS.md` 2026-12-15.
+  - He asked for three deep dives, each running as a background agent and writing to `research/theme_reallocation_2027/data/`:
+    - `wave2_power_producers_canada.md`: what VST, CEG and BEPC do, plus Canadian producers. He prefers Canadian vehicles where comparable (Build Canada overlap).
+    - `wave2_grid_deep_dive.md`: compare GRID, HUBB, GEV, ETN and BDGI against every alternative, and say why nothing else.
+    - `wave2_drug_discovery_deep_dive.md`: why AZN, Roche and SDGR, the other players, and the LLY decision.
+  - **Next exact step:** once all three finish, synthesize them into `SUMMARY.md` (insert a §3.8 "Wave 2 deep dives" without rewriting §3.1–3.7) and present to Hooman. If an agent died, re-run only its stream; partial output is in its file.
+- **Update 2026-12-15 (later) — [WAVE 2 DONE; AWAITING HOOMAN DECISIONS]**
+  - All three deep dives are complete and synthesized into `research/theme_reallocation_2027/SUMMARY.md` §3.8. The grid synthesis was written by the main session after the agent crashed twice.
+  - Revisions:
+    - Power: VST 1.0 / BEP Inc. 0.75 / CEG +0.25.
+    - Grid: plan unchanged; VMI, Siemens Energy and Hammond added to the watchlist.
+    - Drug discovery: AZN/RHHBY unchanged; SDGR ≤ $20; RXRX gate moved to Phase 3 first patient dosed; LLY stays in the Healthcare slot on a rolling 22×/20× forward-EPS gate.
+  - Revised starter total is about $18.8k.
+  - **Next exact step:** get Hooman's answers to the §3.8 open list (power cap, drug sleeve on top of Healthcare, reserve, which starters and accounts, live-sheet edit, VMI mini-review). Record the confirmed items in `DECISIONS.md`.
+
+- **Update 2026-12-23: decisions confirmed, live sheet edited, buy ladder written.**
+  - Confirmed: power cap about 10.5%; drug discovery merged into Healthcare at 7.0%; the 1.5-point reserve stays in the Global equity core (10.5%); starter placement and accounts deferred to Hooman, with a price-driven buy order (DECISIONS.md, 2026-12-23).
+  - **Live FR_Portfolio targets edited and verified:**
+    - core 10.5, Healthcare 7.0, Utilities 2.0, copper 4.0, ref_oil_prod 0, grid 3.0;
+    - new `power_generation` 2.0 row (row 53), giving a total of 100%;
+    - E1:K23 unchanged; holdings now start at row 72.
+    - Backup: `research/theme_reallocation_2027/data/sheet_backups/FR_Portfolio_before_20261223.json`.
+    - `build_dashboard.py` `TARGETS` is stale; do not rebuild from it.
+  - Buy ladder: `research/theme_reallocation_2027/buy_ladder_2026-12-23.md`.
+    - VST and CEG are at their gates; AZN is near its gate.
+    - Oil: CNQ is cheaper, but buy XOM to fill the empty 2.5% slot, because CNQ is already about 3.3%.
+    - Power before grid.
+    - The XOM ≤ $150 and VHT pullback gates are new proposals, still unconfirmed.
+  - VMI mini-review is done (`data/wave3_vmi_mini_review.md`).
+    - Verdict: watchlist. 4 shares at ≤ $380, or ≤ $450 if Q4 guides 2027 adjusted EPS ≥ $25.50 with backlog ≥ $1.75B; if a gate fires, it replaces HUBB's +3 add.
+    - Proposed: drop the HUBB +3 add and cut GRID's full-build size from 30 to 28 shares, because the grid build is about 3.47% after GEV's rally.
+  - **Next exact step:** Hooman to confirm (a) XOM vs CNQ, (b) the XOM ≤ $150 and VHT pullback gates, (c) the VMI gate and the HUBB/GRID trims.
+
 ## MSFT/GOOGL cheapness check and In the Money podcast picks research — 2026-12-05
 
 - **[RESEARCH ONLY; NO TRADES; AWAITING HOOMAN REVIEW]** MSFT ($450) and GOOGL ($285.39) are both **FAIR, not cheap**. Clear-buy gates are about MSFT $395–420 and GOOGL $235–255. Evidence: `/Users/ana.rodrigues/Desktop/hooman/hs_scripts/claude/fin_research/portfolio/research/msft_googl_cheapness_2026-12/SUMMARY.md`.

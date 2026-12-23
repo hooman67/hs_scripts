@@ -4,6 +4,67 @@ Last updated: 2026-11-12
 
 Format: **Date — Decision — Rationale — Who decided**
 
+## 2026-12-23 — Theme plan targets approved and written to the live FR_Portfolio sheet
+
+- **[CONFIRMED BY USER]** The **power-complex cap rises from 7.5% to about 10.5%**. It covers uranium/nuclear 3.5, grid 3.0, the new power_generation sleeve 2.0 and Utilities 2.0.
+- **[CONFIRMED BY USER]** **AI drug discovery (1.5%) sits on top of Healthcare** and is **merged into the Healthcare sleeve, which goes to 7.0%**. Inside it: AZN 0.6, RHHBY 0.6, SDGR ≤ 0.2 and RXRX ≤ 0.1, with LLY keeping its gated ≤ 1% slot.
+- **[CONFIRMED BY USER]** The **1.5-point reserve stays in the Global equity core**, so the core goes from 15% to 10.5%. MSFT is still funded only by the JQUA swap inside Quality compounders.
+- **[CONFIRMED BY USER]** The **live FR_Portfolio targets were edited**:
+  - Global equity core 15 → 10.5
+  - Healthcare 5.5 → 7.0
+  - Utilities 2.5 → 2.0
+  - copper 2 → 4
+  - ref_oil_prod 2 → 0
+  - grid/electrification 1.5 → 3.0
+  - new row **power_generation 2.0** (VST + BEP Inc.; CEG stays in uranium/nuclear)
+
+  The total is still 100%. A backup of the sheet before the edit is at `research/theme_reallocation_2027/data/sheet_backups/FR_Portfolio_before_20261223.json`.
+- **[CONFIRMED BY USER]** A **Valmont (VMI) mini-review** was launched (`research/theme_reallocation_2027/data/wave3_vmi_mini_review.md`).
+- **[CONFIRMED BY USER]** **Which starters to place, and in which accounts, is deferred.** Hooman will decide based on where he has cash. His buy order is **price-driven ("buy what's cheaper")**; he expects another market leg down, so he is not rushing.
+- **[CONFIRMED BY USER]** His buy priority tiers:
+  1. Healthcare (AZN, RHHBY, VHT, LLY): non-AI, AI-benefiting and resilient.
+  2. A tiny bit more oil, XOM or CNQ, whichever is cheaper. Thesis: the Iran war restarts and the US SPR is low.
+  3. Power generators (BEP, VST, CEG) vs grid (GRID, HUBB).
+  4. MSFT, AMZN and GOOGL only at the right price.
+- Note: `build_dashboard.py` still has an older hardcoded `TARGETS` list. Do not rebuild the tab from it without first syncing it to the live sheet.
+
+## 2026-12-15 — Utilities target cut to 2.0%; grid target set at 3.0%
+
+- **[CONFIRMED BY USER]** Keep **VPU** as the recession and AI-bust hedge, but cut the **Utilities target from 2.5% to 2.0%**. That equals the current 70 shares, so nothing is sold.
+- **[CONFIRMED BY USER]** Set **grid/electrification equipment to 3.0%** (from 1.5%). The vehicles are not yet approved; Hooman asked for a comparative deep dive on GRID, HUBB, GEV, ETN, BDGI and the alternatives.
+- **[PENDING USER REVIEW]** These are still open:
+  - **Power-producer sleeve:** Hooman wants an explanation of VST, CEG and BEPC, plus research on Canadian producers; he prefers Canadian vehicles where they are comparable (Build Canada overlap).
+  - **Drug-discovery sleeve:** awaiting a deep dive that covers why AZN, Roche and SDGR, the other players, and Lilly.
+  - **Other open items:** the power-complex cap, whether drug discovery sits inside or on top of Healthcare, and the 1.5-point reserve.
+- The live `FR_Portfolio` targets have not been edited. — Hooman.
+
+## 2026-12-12 — DBE target to 0%, copper to 4%; theme funding and research scope set
+
+- **[CONFIRMED BY USER]** Set **`ref_oil_prod` (DBE) from 2% to 0%** ("we missed the boat") and add the freed 2 points to **copper, 2% → 4%**. No DBE is held, so no sale follows.
+- **[CONFIRMED BY USER]** Up to **6 points of the 15% Global equity core** may fund the new theses (core falls to no less than 9%). The theses are MSFT, AI-assisted drug discovery, and electricity generation/grid/materials.
+- **[CONFIRMED BY USER]** Raise **grid/electrification to at least 2.5%** (from 1.5%). The Utilities target (2.5% VPU) is undecided pending the research explanation.
+- **[CONFIRMED BY USER]** Vehicle style: **ETF core plus a few direct leaders**, keeping the 2% single-company cap.
+- **[CONFIRMED BY USER]** Drug discovery: **mostly large enablers**, plus a small speculative pure-play basket.
+- **[CONFIRMED BY USER]** AI limit: count ADBE as AI exposure. **No new AI adds except MSFT, GOOGL or AMZN at their valuation gates.**
+- **[PROPOSAL — NOT YET CONFIRMED]** Exact theme targets, vehicles and gates await `research/theme_reallocation_2027/SUMMARY.md`.
+- The live `FR_Portfolio` targets have not been edited. — Hooman.
+
+## 2026-12-12 — 2027 theme priorities recorded; sizing and vehicles pending research
+
+- **[CONFIRMED BY USER]** Next buys should include **MSFT at the right price**. Hooman expects MSFT to outperform in 2027. Use the existing gates: clear buy at about **$395–420**, or the late-January 2027 FY27-Q2 evidence gate (`/Users/ana.rodrigues/Desktop/hooman/hs_scripts/claude/fin_research/portfolio/research/msft_googl_cheapness_2026-12/SUMMARY.md`, §6). The December 11 chat proposal, not executed, was a 3-share starter funded from JQUA with limit orders at $420 and $395.
+- **[CONFIRMED BY USER — thesis]** **AI-assisted drug discovery** will be a winning 2027 theme. Increase the allocation to it.
+- **[CONFIRMED BY USER — thesis]** Increase exposure to **electricity generation** and its physical build-out: materials (copper, steel), transformers and other grid equipment. Hooman expects this to be a major 2027 theme.
+- **[CONFIRMED BY USER — direction]** **Limit AI exposure going forward**, because AI winners are hard to pick, while every AI winner will need electricity. GOOGL and AMZN, Hooman's favourites, remain possible exceptions.
+- **[CONFIRMED BY USER — funding]** Most of the new allocation should come from the **Global equity core** ("overall market") target, currently 15%.
+- **[PROPOSAL — NOT YET CONFIRMED]** Target sizes, vehicles and entry gates await research and Hooman's answers to the scoping questions. No targets changed and no trades recorded.
+- **Interactions to resolve:**
+  - the accepted 7.5% direct power-complex cap (2026-09-07);
+  - the stagflation playbook (cash is dry powder; no VTI/VXUS deployment);
+  - the quality-first framing;
+  - the 2% single-company cap;
+  - existing AI-linked holdings (NVDA, LRCX, ANET, SOXQ, GEV, CEG);
+  - ADBE concentration (about 57% of net worth). — Hooman.
+
 ## November 19 VGIT fill recorded — 2026-11-20
 
 - **[EXECUTED BY USER; LIVE VERIFIED]** November 19, 15:43 ET: bought **60 `VGIT` at US$57.265** (US$57.27 Day limit), gross **US$3,435.90**. It was missing from the earlier November 19–20 update and is recorded once here.

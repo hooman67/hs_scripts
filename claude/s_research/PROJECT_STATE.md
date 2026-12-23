@@ -1,5 +1,13 @@
 # Project State
 
+## Security cameras — 2026-12-22 (active; current checkpoint)
+
+[USER-CONFIRMED REQUIREMENTS] Up to 2 cameras (garage door; front door + backyard gate, ~10 ft apart, possibly one camera), rental (adhesive/clamp preferred, drilling possible), mounted outdoors under a covered eave, blackout-capable on battery/power bank, no subscription, budget $100-250 one-time, 41-day runtime target matching water reserve. Must-have: person/motion alerts inside the house with internet down, plus person/motion-triggered clips. Everything else is bonus. Always-on local DIY box (Pi/mini PC) acceptable. Existing: two eufy Indoor Cam E30 (T8417), both same model. Power: 200 W solar charging a "2000" power station (Wh vs W rating to verify). Door light is motion-activated.
+
+Bounded batch: verify E30 specs/power/RTSP/offline behavior; no-subscription battery outdoor alternatives and their offline alert behavior; local alert stacks (Frigate/Home Assistant/HomeKit), router power and 41-day energy budget. Serial number and address stay out of tracked files.
+
+Next exact step: complete source batch, then write research/security_cameras/SUMMARY.md and insert README/DECISIONS/LEARNINGS entries. Storage: real local macOS checkout /Users/ana.rodrigues/Desktop/hooman/hs_scripts; no Pluto scratch, remote backup not claimed.
+
 ## Medical response mapping — 2026-11-17 (complete; current checkpoint)
 
 [USER-AUTHORIZED ADDITION COMPLETE] Added compact prevention/recognition, medicine/treatment and equipment/resource tables beside the risk inventory, with all 46 main and 10 newborn/postpartum IDs covered exactly once across 51 grouped response rows. Added clinician antibiotic candidate formulary, real formulation/cold-chain/procedure dependencies, veterinary options, service levels and derived P1/P2/P3 categories. Systemic infection treatment is P1; prescription status is separate from priority. All options/quantities remain proposals, not purchases or individual prescriptions.
