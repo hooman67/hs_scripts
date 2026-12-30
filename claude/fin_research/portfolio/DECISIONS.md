@@ -4,6 +4,122 @@ Last updated: 2026-11-12
 
 Format: **Date — Decision — Rationale — Who decided**
 
+## 2026-12-30 — Critical-metals sleeve final: Lynas + 5N Plus (REXC declined)
+
+- **[CONFIRMED BY USER]** "just Lynas and 5n Plus. You can record this in the plan and make the changes now."
+- 2.25% sleeve:
+  - MXI: hold at 0.67%.
+  - Lynas: 1.00%, buy ≤ $10.25 / 9.25 / 8.25.
+  - 5N Plus: 0.58%, buy ≤ C$32 / 29 / 26. Hooman counts 5N Plus as industrial/critical metals, not rare earth.
+- REXC declined. Neo, MP and Iluka are on the watchlist; Glencore is out of the sleeve.
+- Plan: `research/theme_reallocation_2027/SUMMARY.md` (bullet after Copper).
+- Sheet (backup `research/analyst_tracking/data/sheet_backups/FR_Portfolio_before_20261230b.json`): 4 cells changed.
+  - MXI: Name Tgt I106 0.01 → 0.0067; ADD-when O106 → "Hold; do not add".
+  - VNP: Name Tgt I141 blank → 0.0058; gates prepended to ADD-when O141.
+  - Sleeve target unchanged.
+
+## 2026-12-30 — Critical-minerals sleeve revised: health test applied to every name
+
+- Hooman challenged the 12-30 sleeve: why REXC and Glencore are out, and why Neo is in when it fails quality.
+- Re-scored every candidate on one test: profitable operations, positive operating cash flow, net cash or modest debt.
+  Full table: `research/analyst_tracking/SUMMARY.md`, Q&A after §7.2.
+- **Revised:** MXI hold 0.67%; **Lynas 1.00%** (≤ $10.25 / 9.25 / 8.25); **5N Plus 0.58%** (≤ C$32 / 29 / 26). Total 2.25%.
+  Neo removed (negative operating cash flow, dilution, China plants); now watchlist.
+- REXC out: only ~20% of its holdings pass the health test (Lynas). Glencore out: healthy and cheap, but no rare earths.
+- Alternative offered, not chosen: Lynas 0.75% + REXC 0.25% for diversification.
+
+## 2026-12-30 — Critical-minerals (ex-China) sleeve: final targets and gates
+
+- **[CONFIRMED BY USER]** Indonesia nickel (NIKL) skipped. No iron ore (BHP/RIO rejected; BHP already sits inside ICOP).
+  `industrial_metals` target stays at 2.25%.
+- **[SET AT HOOMAN'S REQUEST]** ("target and fill our sleeve for critical metals outside of China"). Details are in
+  `research/analyst_tracking/SUMMARY.md` §7.2.
+  - MXI: hold at 0.67%.
+  - Lynas: 0.75%, buy ≤ $10.25 / 9.25 / 8.25 (Schwab).
+  - Neo: 0.25%, buy ≤ C$27 / 24.5 / 22 (Questrade RRSP).
+  - 5N Plus: add +0.25% to 0.58%, buy ≤ C$32 / 29 / 26.
+  - Total 2.25%. Gap ≈ $7.6k. Nothing triggers on 12-30.
+- REXC, GLNCY and NIKL removed from the buy list. MP Materials stays on the watchlist (loss-making; ~43× run-rate EBITDA).
+- No sheet edit; no orders.
+
+## 2026-12-30 — Copper sleeve: buy sizes and price gates set
+
+- **[CONFIRMED BY USER]** Hooman asked to settle the copper sleeve by adding sizes and gates to the confirmed
+  Dec 12 note: "COPX + ICOP core, COP.U while it trades at a discount, FCX and Lundin as direct leaders, hold NCX."
+- The sizes and gates are in `research/theme_reallocation_2027/SUMMARY.md`, under the Copper 4% bullet:
+  - COPX 1.6% together with ICOP (+$5.0k): ≤ $56 / $52 / $48.
+  - COP.U 0.6% (+$2.45k): ≤ $9.75 / $9.00 / $8.40, and only at a discount to NAV ≥ 8%.
+  - FCX 0.8%: ≤ $48 / $45 / $42, after Q4 guidance.
+  - LUN.TO 0.6%: ≤ C$24.5 / 22.5 / 20.5, after the 2027 guide.
+  - ICOP and NCX: hold.
+- These replace the earlier "no gate on the COPX starter" and the ≤ $54 value gate in `data/wave1_materials.md` §8.
+- The sheet sleeve target (4%) is unchanged. No orders were placed.
+
+## 2026-12-30 — Western critical-minerals position approved; Indonesia nickel research started
+
+- **[CONFIRMED BY USER]** Hooman approved P1 in `research/analyst_tracking/SUMMARY.md` §7: a ~1% staged
+  position in Western, non-China critical minerals, funded from the planned WPM/silver trim.
+  - He asked us to "make sure these are the right names to buy", so the slots (REMX, NEO.TO, GLNCY or VALE)
+    are being re-checked before any gates are final.
+  - The live-sheet target edit (industrial_metals 1% → 2%, and which sleeve gives up the 1%) is not yet made.
+    It waits for the name check and Hooman's confirmation of where the 1% comes from.
+- **[USER VIEW]** Hooman is very bullish on Indonesia's dominance of nickel supply and asked whether his
+  accounts can get exposure to Indonesian nickel miners. Research is in progress
+  (`research/analyst_tracking/data/indonesia_nickel.md`).
+- **[CONFIRMED BY USER] Names revised (see `research/analyst_tracking/SUMMARY.md` §7.1):**
+  - Buy list: LYSDY, REXC, NEO.TO and GLNCY at 0.25% each, plus NIKL 0.25% for Indonesian nickel
+    (added on top). Each is bought in thirds at the gates listed in §7.1.
+  - REMX is dropped because 31% is China-listed and 32.5% is lithium. VALE is dropped because nickel is
+    only about 3–4% of its EBITDA.
+- **[CONFIRMED BY USER] Sheet targets edited on 2026-12-30.** Backup:
+  `research/analyst_tracking/data/sheet_backups/FR_Portfolio_before_20261230.json`.
+  - industrial_metals: 1.0% → 2.25%.
+  - Silver/Plat: 1.0% → 0% (Hooman chose to fund from silver/plat; its target was only 1%).
+  - Global equity core: 10.5% → 10.25%.
+  - Targets still total 100%, and E1:K23 is unchanged.
+  - Side effect: the sheet now flags all ~$28k of silver/plat as TRIM. That is the target arithmetic,
+    not an instruction to sell it all. How far to actually trim silver (WPM etc.) is still Hooman's call.
+
+## 2026-12-29 — Track trusted analysts (Soloway, Dixon, In the Money) as data points
+
+- **[CONFIRMED BY USER]** Hooman asked us to track three trusted sources, build profiles of them, and use
+  their knowledge in planning, allocation and trades. Each is one data point, not an authority.
+  - **Gareth Soloway:** technical analysis. Use the market-level calls from his daily "My Trading Game Plan"
+    and the big picture from his David Lin interviews.
+  - **Simon Dixon:** Hooman agrees with his macro views; we research how to apply them.
+  - **In the Money's stock-picker rankings:** use picker track records when weighing their picks.
+- **[CONFIRMED BY USER]** Every `/fin-check` now reads the latest Soloway game plan. Implemented in
+  `dotclaude/commands/fin_check.md`, section "Analyst inputs", and `dotclaude/scripts/soloway_gameplan.py`.
+- **[RESEARCHER DECISION]** Weighting rules:
+  - Soloway's levels may time a tranche within existing gates, but cannot create a signal or change a gate.
+  - Dixon-driven ideas are capped at about 2% of portfolio risk and must pass the normal gates.
+  - One-year In the Money rankings are a small sample; check for one-hit dependence before trusting a picker.
+- **[PROPOSAL — NOT YET CONFIRMED]** P1–P8 in `research/analyst_tracking/SUMMARY.md` §7. Headlines:
+  - a +1% Western critical-minerals position (REMX / NEO.TO / GLNCY or VALE), funded from the silver trim;
+  - no Sherritt;
+  - an optional crypto target of 3%;
+  - defense target raised to 2%;
+  - keep oil re-entry small given Soloway's "$50 before $100".
+- Revisit: grade Soloway's January calls on 2027-01-15. Re-rank pickers after each year-end episode.
+
+## 2026-12-28 — Dec 23–28 fills recorded (UNG, BEP.TO, JQUA, VGIT)
+
+- **[EXECUTED BY USER; LIVE VERIFIED]** Questrade (sub-account not stated): bought 15 `UNG` at
+  $10.12 (Dec 24), 450 `UNG` at $8.95 (Dec 28), 94 `BEP.TO` at C$51.44 (Dec 24); sold 90 `JQUA` at
+  $74.90 (Dec 24). Ameritrade: bought 123 `UNG` at $10.11 (Dec 24) and 60 `VGIT` at $57.13 (Dec 23).
+  None was previously recorded. Gross fills; fees not supplied.
+- Live `FR_Portfolio` aggregates: UNG 1,902 sh / $19,379.8348 basis / $10.18919 avg (account label
+  now includes Ameritrade); JQUA 121 sh, average unchanged at $74.6492 (provisional realized gain
+  ≈ $22.57); VGIT 383 sh / $21,871.5962 basis / $57.10600 avg; new row 148 BEP Inc. (`TSE:BEP`,
+  power_generation, 0.75% name target per theme SUMMARY.md line 179), 94 sh at C$51.44. Holdings
+  now end at row 149; all SUMIF ranges expanded. Backup:
+  `research/theme_reallocation_2027/data/sheet_backups/FR_Portfolio_before_20261228_trades.json`.
+- Manual cash convention preserved: cash cells A8:C16 unchanged, so the total is overstated by the
+  ≈ US$5.5k net cash these fills used until Hooman updates cash. Protected E1:K23 unchanged.
+- **[ADVICE, NOT A DECISION]** BEP.TO was bought before the Dec 28 brief, but it is the planned BEP
+  Inc. name, now ≈ 0.52% vs its 0.75% target: keep; add only at ≤ US$31.2. UNG is now ≈ 2.8% vs
+  the 1% nat_gas target; Hooman is bullish but intends to stop adding. — Hooman + Copilot.
+
 ## 2026-12-23 — Theme plan targets approved and written to the live FR_Portfolio sheet
 
 - **[CONFIRMED BY USER]** The **power-complex cap rises from 7.5% to about 10.5%**. It covers uranium/nuclear 3.5, grid 3.0, the new power_generation sleeve 2.0 and Utilities 2.0.

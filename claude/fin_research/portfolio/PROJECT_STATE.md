@@ -3,6 +3,42 @@
 **Last updated:** 2026-11-12
 **Status:** Portfolio implementation and targeted sleeve reviews in progress
 
+## Critical minerals (approved) and Indonesia nickel research — 2026-12-30
+
+- [x] P1 approved by Hooman (logged in `DECISIONS.md` 2026-12-30).
+- [x] Re-check the names (REMX vs SETM; NEO.TO; GLNCY vs VALE; alternatives such as Lynas and MP).
+  Output: `research/analyst_tracking/data/critical_minerals_name_check.md` (background agent).
+- [x] Indonesia nickel: which vehicles exist and which of his accounts can trade them.
+  Output: `research/analyst_tracking/data/indonesia_nickel.md` (background agent).
+- [x] Merge both into `research/analyst_tracking/SUMMARY.md` (insertion only) and give Hooman the final
+  buy list with gates.
+- [x] Sheet edited: industrial_metals 2.25%, Silver/Plat 0%, Global core 10.25% (see DECISIONS).
+- [ ] Hooman to decide how much silver/plat (WPM etc.) to actually trim; the sheet now shows the full ~$28k as TRIM.
+- [x] Added the approved names (and NIKL) to BUY_LIST in the holdings viewer's `build.py`.
+- [x] Indonesia skipped; BHP/RIO rejected (iron ore); industrial_metals kept at 2.25% (all confirmed by Hooman).
+- [x] Sleeve sized and gated (SUMMARY §7.2): Lynas 0.75%, Neo 0.25%, 5N Plus +0.25%, MXI hold. Viewer buy list
+  updated; REXC/GLNCY/NIKL removed.
+- [x] Copper sleeve sizes and gates set (theme_reallocation_2027/SUMMARY.md, Copper bullet).
+- [x] **Sleeve final (confirmed):** Lynas 1.0% + 5N Plus 0.58% + MXI hold; REXC declined; Neo removed. Sheet Name Tgt set for MXI and VNP.
+- [ ] Watch: COP.U first third already met (discount ≥ 8%); next check Lynas Dec-quarter report (late Jan 2027).
+
+## Analyst tracking (Soloway, Dixon, In the Money rankings) — 2026-12-29
+
+- **[WAVE 1 COMPLETE]** Canonical file: `research/analyst_tracking/SUMMARY.md`.
+  - It holds the profiles, current views, the cross-analyst conflict table, proposals P1–P8 and a calls ledger.
+  - Evidence is in `data/soloway_notes.md`, `data/dixon_notes.md`, `data/itm_2026_picker_ranking.md` and `data/itm_2026_scorecard.csv`.
+- `/fin-check` now includes a required "Analyst inputs" step: the latest Soloway game plan, fetched via
+  `~/.claude/scripts/soloway_gameplan.py`.
+- **Open — Hooman to decide:** P1 critical minerals +1%, P3 crypto 3%, P4 defense target 2%, P5 small or CVX oil
+  re-entry, P6 VGIT at 10-year ≥ 5.25%, P7 re-price the static gold/BTC sheet rows.
+- **Data gaps:**
+  - Soloway member-only videos are inaccessible.
+  - The Dec 30 game plan was not yet available on 2026-12-29.
+  - Name discrepancies in `research/inthemoneypod_picks/SUMMARY.md` §6: "Matt" vs "Sam" Baldwin, "Tina" vs "Maria" Dreyfus; McSweeney is missing from the show's scorecard.
+- **Next exact step:**
+  1. On 2027-01-15, grade the Soloway January calls in SUMMARY §8.
+  2. If Hooman approves P8, run research wave 2: LNG refresh, FA, V/META, FITB.
+
 ## 2027 theme reallocation plan — 2026-12-12
 
 - **[USER THESES RECORDED; RESEARCH NOT STARTED]** Hooman's priorities, recorded in `DECISIONS.md` 2026-12-12:
@@ -52,6 +88,11 @@
     - Verdict: watchlist. 4 shares at ≤ $380, or ≤ $450 if Q4 guides 2027 adjusted EPS ≥ $25.50 with backlog ≥ $1.75B; if a gate fires, it replaces HUBB's +3 add.
     - Proposed: drop the HUBB +3 add and cut GRID's full-build size from 30 to 28 shares, because the grid build is about 3.47% after GEV's rally.
   - **Next exact step:** Hooman to confirm (a) XOM vs CNQ, (b) the XOM ≤ $150 and VHT pullback gates, (c) the VMI gate and the HUBB/GRID trims.
+
+## Dec 23–28 fills recorded — 2026-12-28
+
+- **[EXECUTED BY USER; LIVE VERIFIED]** UNG +588 (→ 1,902), BEP.TO +94 (new row 148), JQUA −90 (→ 121), VGIT +60 (→ 383). Details in `DECISIONS.md` 2026-12-28.
+- **Open:** Hooman to update the cash-by-account cells (≈ US$5.5k net used); confirm which Questrade sub-account holds BEP.TO, the new UNG and the JQUA sale; decide whether UNG at ≈ 2.8% stays above its 1% target.
 
 ## MSFT/GOOGL cheapness check and In the Money podcast picks research — 2026-12-05
 

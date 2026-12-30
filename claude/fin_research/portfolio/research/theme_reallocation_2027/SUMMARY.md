@@ -57,6 +57,46 @@ Use **4.5 of the 6 available points** from the Global equity core (15% → 10.5%
 - **New power-producers (IPP) sleeve, 2.0%**: VST 1.0%, CEG +0.5% and BEPC 0.5%. 0.5 point of this comes from cutting **Utilities 2.5% → 2.0%**. Keep VPU as the recession/AI-bust hedge; no sale is needed.
 - **AI-assisted drug discovery, 1.5%**, on top of Healthcare: AZN 0.6%, Roche (RHHBY) 0.6%, and SDGR 0.2% gated on an event. Optionally RXRX ≤0.1%. **No ETF.**
 - **Copper 4%** (confirmed): COPX + ICOP core, the Sprott Physical Copper Trust (COP.U) while it trades at a discount, FCX and Lundin as direct leaders, and hold NCX. **No steel or aluminum sleeve.** Nucor is optional, but only inside the existing 1% industrial-metals target at ≤ $215.
+  - **Copper buy sizes and gates (set 2026-12-30 at Hooman's request)**
+
+    - Sleeve size: 4.0% ≈ $24.4k (portfolio $609.3k on the sheet). Held ≈ $8.4k: ICOP $4.7k, NCX $2.45k,
+      COP.U $1.2k. To buy ≈ $16.0k.
+    - Prices are the 2026-12-30 close (yfinance, SECONDARY), except the COP.U discount (VERIFIED: Sprott,
+      2026-12-29).
+    - The weights come from `data/wave1_materials.md` §8. The price thirds are new and reflect Hooman's
+      "buy cheaper, expect another leg down" preference.
+
+    | Name | End weight | Add ≈ $ | Last | Buy in thirds at (shares) | Extra condition | Account (ASSUMED) |
+    |---|---:|---:|---:|---|---|---|
+    | COPX | 1.6% with ICOP | +$5.0k | $58.64 (52-week low $56.33; 3-year median $45.26) | ≤ $56 (30) / ≤ $52 (32) / ≤ $48 (35) | Backstop: buy remaining thirds if COPX closes above a *rising* 50-day average (now $65.9 and falling); time stop 2027-06-30, in two monthly halves | Ameritrade |
+    | ICOP | (in the 1.6%) | 0 | $39.59 | Hold; no adds | Contains BHP; a later swap to COPX is a tax question | — |
+    | COP.U | 0.6% | +$2.45k | $9.66; NAV $10.89; **discount −11.35%** | ≤ $9.75 (84) / ≤ $9.00 (91) / ≤ $8.40 (97) | Every buy needs a **discount ≥ 8% to NAV**. Sprott says the trust is a PFIC (VERIFIED) | QT Cash (PFIC filing; confirm with the tax preparer) |
+    | FCX | 0.8% | +$4.9k | $50.02 (forward P/E 12.3; 52-week low $45.99) | ≤ $48 (34) / ≤ $45 (36) / ≤ $42 (39) ≈ 11.8× / 11.1× / 10.3× forward EPS | Q4 results (late Jan): 2027 copper sales guide not cut > 10% and Grasberg ramp reaffirmed | QT RRSP |
+    | LUN.TO | 0.6% | +C$5.3k (~$3.65k) | C$25.51 (forward P/E 13.3; 52-week low C$22.56) | ≤ C$24.5 (72) / ≤ C$22.5 (78) / ≤ C$20.5 (86) ≈ 12.8× / 11.7× / 10.7× forward EPS | 2027 guidance (Feb) ≥ 2026 production | QT RRSP |
+    | NCX | 0.4% | 0 | — | Hold; no adds | Speculative exception | — |
+
+    - **First buys are near now** for COPX (−4.5% away) and COP.U (its first third, ≤ $9.75, is already
+      met).
+    - FCX and Lundin first need their late-January / February results.
+    - **Pause rule (all names):** ICSG April-2027 surplus forecast > 500kt plus visible inventory rebuild
+      outside the US, or an FCX/Lundin guidance cut > 15%.
+    - Arithmetic: the forward multiples use yfinance forward P/E. Implied forward EPS is FCX ≈ $4.07 and
+      LUN ≈ C$1.92 (ASSUMED arithmetic).
+- **Critical metals ex-China 2.25%** (the sheet's `industrial_metals` row; **[CONFIRMED BY USER] 2026-12-30**):
+  Lynas + 5N Plus, hold MXI. No iron ore (BHP/RIO), no Indonesia nickel, no REXC, no Neo, no Glencore.
+  Why: `research/analyst_tracking/SUMMARY.md` §7.1–7.2 and the Q&As after it (health table).
+
+    | Name | End weight | Add ≈ $ | Last (12-30) | Buy in thirds at (shares) | Extra condition | Account |
+    |---|---:|---:|---:|---|---|---|
+    | MXI | 0.67% | 0 | $99.67 | Hold; no adds | — | As held |
+    | Lynas (LYSDY) | 1.00% | +$6.1k | $10.93 | ≤ $10.25 (198) / ≤ $9.25 (219) / ≤ $8.25 (246) | 2nd and 3rd thirds after the Dec-quarter report (late Jan 2027): no equity raise | Schwab/Ameritrade (OTC ADR) |
+    | 5N Plus (VNP.TO) | 0.58% | +C$2.2k | C$35.96 | ≤ C$32 (23) / ≤ C$29 (25) / ≤ C$26 (28) | February 2027 outlook not cut | Questrade |
+
+    - Gap ≈ $7.6k. Nothing triggers on 12-30. No time stop: unfilled money stays in cash.
+    - **Pause rule:** China permanently lifts rare-earth export controls *and* the non-China NdPr premium closes;
+      Lynas loses its Malaysian licence; or either company raises equity at a discount.
+    - Watchlist only: Neo (until operating cash flow is positive for two quarters), MP (below ~$30), Iluka (after
+      refinery commissioning), REXC (≤ $10.50 only if Hooman changes his mind).
 - **MSFT**: no new target. Buy it **inside Quality by swapping JQUA dollar for dollar** (existing rule), with a 3-share starter now and limit orders at $420 and $395. GOOGL and AMZN stay gated (≈$235–255; ≈$225, ASSUMED).
 
 **Staging:** about **$18.7k (~3.0%) of cash** goes into starters now. The rest waits for the Jan–Feb 2027 results and the price gates. Cash would fall from about 35.7% to about 32.7%.

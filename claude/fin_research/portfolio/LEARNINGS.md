@@ -6,6 +6,28 @@ Rules: every learning gets a source or date, a confidence mark (VERIFIED / ASSUM
 
 ---
 
+## Screening: apply Hooman's health test to every name, with no silent exceptions — 2026-12-30
+
+- **VERIFIED (Hooman, 2026-12-30):** "why is NEO there eventhough its not passing quality risk? re-evaluate the names
+  ... I told you this once already but you didnt do it"
+  - Score every candidate in one table on the same health test (profitability, operating cash flow, debt) before sizing.
+  - If a name that fails is still proposed (for Build Canada, price, or diversification), say so explicitly as an
+    exception. Never keep it quietly.
+  - When Hooman asks for names "purely on health", deliver the full scored table, not a short list.
+
+## Interaction: answer first, ask for approvals later — 2026-12-30
+
+- **VERIFIED (Hooman, 2026-12-30):** "you keep asking questions forcing me to approve changes to the plans
+  and allocations before answering my questions."
+  - When Hooman asks questions, answer all of them fully first.
+  - Do not attach plan or allocation approval forms to the answer.
+  - Keep proposals as proposals, and leave the sheet and buy list unchanged until he gives an instruction.
+  - Ask only when an answer genuinely depends on missing information.
+- **VERIFIED (2026-12-30 name check):** check basic identity facts (country, what the company actually
+  produces) before slotting a name into a theme.
+  - Lynas is Australian; 5N Plus makes germanium/tellurium materials, not rare earths; Lundin Mining is a
+    copper miner; Glencore has no rare-earth business.
+
 ## AI supplier quality and silver implementation — 2026-11-01
 
 - **VERIFIED, latest issuer results:** LRCX and KLAC have the strongest combined operating economics

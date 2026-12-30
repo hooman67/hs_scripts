@@ -152,6 +152,31 @@ mover, data error, actionable position and underweight sleeve.
 8. **Do NOT execute or edit records.** Hooman trades in his brokerage, then tells you the fills; only
    then do you log them (manual dashboard update, not this skill).
 
+## 📺 Analyst inputs: Soloway game plan (REQUIRED every run; Hooman's request, 2026-12-29)
+
+Hooman tracks a few analysts he trusts as additional data points, not as authorities. Their
+profiles, current views and weighting rules are in
+`/Users/ana.rodrigues/Desktop/hooman/hs_scripts/claude/fin_research/portfolio/research/analyst_tracking/SUMMARY.md`.
+Read its "How to use in /fin-check" section before applying them.
+
+1. **Fetch the newest available "My Trading Game Plan" transcript** (Gareth Soloway, public playlist):
+   ```bash
+   uv run -q --with yt-dlp --with youtube-transcript-api python3 ~/.claude/scripts/soloway_gameplan.py --n 1
+   ```
+   Read the transcript the script prints (`OK|id|title|path`). If today's episode is `UNAVAILABLE`, use the newest
+   available one and state its date. Member-only videos are not accessible.
+2. **Extract only the market-level calls:** S&P 500, Nasdaq, oil, Treasury yields, US dollar, gold,
+   silver, bitcoin, natural gas and copper. For each, record his bias, key support/resistance levels,
+   triggers/invalidations and timeframe. Single-stock setups matter only for names Hooman holds or watches.
+3. **Report a short "Soloway game plan" note** in the brief, giving the episode date. Say where his read
+   agrees or conflicts with the stagflation phase read, the melt-up watch and today's buy gates
+   (e.g., "he expects S&P support at X; MSFT gate $420 unchanged").
+   Soloway's calls are short-term technical inputs (ASR captions; tickers and levels can be mis-heard).
+   They can inform the timing of a tranche, but cannot by themselves create a buy/sell signal or change a
+   gate or target. Label his levels "per Soloway (ASR)".
+4. If his big-picture view (e.g., a new David Lin interview) materially changes, flag it and propose an
+   update to the analyst-tracking SUMMARY rather than silently changing the playbook.
+
 ## ⚠️ STAGFLATION PLAYBOOK (2026-07-26 — Hooman's macro game-plan; apply this to every read)
 
 Hooman's base-case macro path is an **oil-shock stagflation**, in two phases, and it dictates the
