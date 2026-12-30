@@ -630,6 +630,8 @@ liquidate it at NAV, which is a taxable event in a taxable account.
 
 | Said | Who | Call | Check by | Result |
 |---|---|---|---|---|
+| 2026-12-30 | Soloway | Silver back above $50 by late Jan / early Feb 2027 (from ≈ $41; tax-loss selling ends) (ASR) | 2027-02-15 | open |
+| 2026-12-30 | Soloway | Gold: a daily close below $3,530 means a retest of the lows (GC $3,532 on 12-30) (ASR) | 2027-01-31 | open |
 | 2026-12-24/29 | Soloway | S&P to 7,550–7,600 in early January | 2027-01-15 | open |
 | 2026-12-29 | Soloway | Nasdaq to just under 26,000 | 2027-01-15 | open |
 | 2026-12-24 | Soloway | Silver above $50 by late January | 2027-01-31 | open |
