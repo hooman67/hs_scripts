@@ -67,3 +67,5 @@ The project succeeds when Hooman can choose and implement a clearly sized, budge
 - /Users/ana.rodrigues/Desktop/hooman/hs_scripts/claude/s_research/research/medicine/SUMMARY.md — start at "Medical risks first — 2026-11-17" for the 90-day likelihood/severity inventory, newborn/postpartum overlays, dog risks and evidence limits; historical shopping ranks below are superseded pending risk-to-options mapping.
 
 - /Users/ana.rodrigues/Desktop/hooman/hs_scripts/claude/s_research/research/medicine/SUMMARY.md — response-option tables now cover every risk ID, plus systemic-antibiotic candidates, equipment/formulation dependencies and availability-based P1/P2/P3; exact procurement remains proposed.
+
+- /Users/ana.rodrigues/Desktop/hooman/hs_scripts/claude/s_research/research/security_cameras/SUMMARY.md — blackout-capable, subscription-free security cameras: factors, existing eufy E30 limits, tiered options (proposed Reolink Argus 3 Pro + Home Hub Mini local siren), 41-day power budget, failure modes and acceptance test; begun 2026-12-22, nothing purchased.

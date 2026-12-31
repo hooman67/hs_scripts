@@ -1,5 +1,11 @@
 # Durable Learnings
 
+## Blackout camera alerts need a local path — 2026-12-27
+
+- `[VERIFIED / VENDOR]` Reolink's battery-camera table shows no push notifications when Wi-Fi works but internet is down, while LAN live view, playback and microSD recording continue. eufy says pushes need internet. Tapo confirms offline LAN viewing without notifications. Sources retrieved 2026-12-22/23: https://support.reolink.com/articles/360006943713-Whether-Reolink-Battery-powered-Cameras-Can-Work-without-WiFi-or-Internet-Connection/, https://www.eufy.com/au/story/security-camera/security-cameras-without-wifi, https://www.tp-link.com/nordic/support/faq/2742/.
+- `[VERIFIED]` Home Assistant Companion Local Push delivers over a local WebSocket, not APNs/FCM. On iOS it requires the internal URL and configured home SSID. iOS ntfy instant delivery normally depends on an upstream APNs relay. Sources: https://companion.home-assistant.io/docs/notifications/notification-local/, https://docs.ntfy.sh/config/#ios-instant-notifications.
+- `[ASSUMED / CALCULATED]` Always-on Wi-Fi cameras + router + detection server (~25 W, ~667 Wh/day) cost more energy than average January output from a 200 W panel (~561 Wh/day with 25% losses). A PIR battery camera plus a ~5 W hub (~133 Wh/day) leaves wide margin. Full calculations: /Users/ana.rodrigues/Desktop/hooman/hs_scripts/claude/s_research/research/security_cameras/SUMMARY.md.
+
 ## Medicine availability depends on formulation and resources — 2026-11-17
 
 - `[VERIFIED]` NLM says mixed amoxicillin/clavulanate liquid needs refrigeration and disposal after 10 days; cephalexin liquid needs refrigeration/disposal after 14 days; amoxicillin liquid permits room temperature with disposal after 14 days, refrigeration preferred. Exact dispensed labels control. Sources inspected 2026-11-17: https://medlineplus.gov/druginfo/meds/a685024.html, https://medlineplus.gov/druginfo/meds/a682733.html, https://medlineplus.gov/druginfo/meds/a685001.html. Scope: these liquids after preparation, not unopened powder shelf-life guarantees.

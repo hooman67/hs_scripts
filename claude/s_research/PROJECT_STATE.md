@@ -1,5 +1,60 @@
 # Project State
 
+## Security cameras — 2026-12-30 (session closed; resume here)
+
+Stopping point: the research batch is complete. The canonical summary is /Users/ana.rodrigues/Desktop/hooman/hs_scripts/claude/s_research/research/security_cameras/SUMMARY.md. Read its "Update 2026-12-27" and "Follow-up 2026-12-27" sections first; they supersede the original one-camera proposal.
+
+Purchase status:
+- [USER-STATED 2026-12-27] Hooman said he was ordering the Reolink two-camera kit (Home Hub Mini + 2 × Argus 3 Pro + 2 Solar Panel Lite; $186.99 Newegg / $219.99 Walmart).
+- He was considering the AGI TF138 256 GB microSD ($38.99 Newegg).
+- Order completion, seller, delivery date and return deadline are NOT confirmed. Ask him.
+
+Not yet bought or decided: dedicated camera power bank (shortlist EcoFlow RIVER 3 or BLUETTI EB3A; Anker C300 DC rejected, "UPS: No"), 12 V station-to-hub cable, mounts, optional 100 W panel, optional travel router.
+
+Open items:
+1. Whether the Home Hub Mini supports cameras on its own Wi-Fi ("Sync Home Hub Wi-Fi"; Reolink documents it only for Home Hub and Hub Pro). If not, the router must be powered (~267 Wh/day assumed). Hooman was given four questions to ask Reolink support.
+2. Measured hub and router watts. The 5 W hub and 10 W router figures are assumptions; 12 V/1 A is the hub's maximum.
+3. Main station model, and whether its "500 W" is maximum output or solar input.
+4. Hub's DC plug size and polarity.
+5. Earlier doc inconsistencies, flagged but not fixed:
+   - README lists a missing COSTCO_14_DAY_SHOPPING_LIST.md.
+   - The food 41-day .docx files are absent.
+   - navigation.md and tools.md are not in the README file map.
+   - AGENTS.md uses stale /home/colligo paths on this Mac.
+
+Next exact step: confirm the order and return deadline with Hooman. On delivery, run the return-window test in the summary:
+- f3 capacity check of the card, then format it in the hub.
+- Firmware updates; Alarm Volume; Person-only siren.
+- "Sync Home Hub Wi-Fi" check.
+- Internet-off and router-off walk tests, day and night.
+- 24 h metering of hub and router.
+- A week of camera battery percentages.
+Then size the camera power bank (hub-only ≈133 Wh/day vs hub+router ≈400 Wh/day) and pick mounts and the cable.
+
+## Security cameras — 2026-12-27 late (kit being ordered; current checkpoint)
+
+[USER-STATED] Hooman is ordering the Reolink two-camera kit (Home Hub Mini + 2 × Argus 3 Pro + solar). He is considering the AGI TF138 256 GB microSD ($38.99, Newegg). The researcher judged it acceptable for the hub's event-only recording, with a capacity test and monthly playback checks. If Mini AP mode fails, the router must be powered (proposals in the summary's follow-up section). Delivery and setup are not confirmed.
+
+Next exact step: on delivery, run the return-window test in the summary: firmware, alarm volume, Person-only siren, "Sync Home Hub Wi-Fi", internet-off and router-off walk tests, and 24 h metering of hub and router watts. Then choose the camera battery size.
+
+## Security cameras — 2026-12-27 (two-camera revision; current checkpoint)
+
+[USER-CONFIRMED 2026-12-27] Main station: "2000 Wh total capacity", "supports up to 500 W"; it is shared for other uses, so the cameras need a dedicated power bank. Lease allows the mounts. **Two cameras are needed.** A spare Intel laptop is available. Hooman asked for check steps for Home Hub Mini AP mode and siren volume.
+
+[RESEARCHER PROPOSAL] The Reolink two-camera kit (Home Hub Mini + 2 × Argus 3 Pro + 2 solar panels) costs $186.99 at Newegg or $219.99 at Walmart. With the hub microSD, mounts and a 12 V cable, the subtotal is ≈ $212–305.
+- Dedicated power bank: a 245–288 Wh LiFePO4 unit with a 12 V DC output and pass-through charging (~$150–350, priced separately). That gives ~1.6–1.8 sunless days at an assumed 5 W hub draw.
+- Optional: run Home Assistant on the spare laptop for silent phone alerts over the local network, using Local Push. It adds ~267 Wh/day around the clock, so it is energy-viable only if the laptop and phones can use the hub's Wi-Fi with the router off.
+- Siren volume is documented (Settings → Sounds → Alarm Volume). Mini AP mode is UNVERIFIED: the "Sync Home Hub Wi-Fi" article names only the Home Hub and Home Hub Pro.
+- Nothing purchased; no vendor contact.
+
+Next exact step: Hooman asks Reolink the four pre-purchase questions in the summary's update section and decides whether to buy. After purchase, run the return-window test (internet-off, router-off, 24 h power metering) before Jan 31 if buying at Walmart. Main station model is still useful, to tell whether 500 W is solar input or output.
+
+## Security cameras — 2026-12-27 (first batch complete; current checkpoint)
+
+[RESEARCH BATCH COMPLETE] Canonical: /Users/ana.rodrigues/Desktop/hooman/hs_scripts/claude/s_research/research/security_cameras/SUMMARY.md. It covers 12 factors, E30 limits (indoor-rated, USB-only, cloud-dependent pushes, stock RTSP H.264 1080p unverified for this firmware), tiered options, 41-day power calculations, geometry, failure modes and the acceptance test. Proposal only: 1 × Reolink Argus 3 Pro + solar and a Reolink Home Hub Mini (~$185–215) for the offline in-house siren. A second camera, Home Assistant Local Push or E30 + Frigate are later upgrades. Nothing purchased; no vendor contact.
+
+Next exact step: Hooman answers the summary's open questions (power-station Wh/model and 12 V DC port, lease mounting, one- versus two-camera sightline, Hub Mini AP mode and siren volume, any spare Intel computer). Then finalize the shopping proposal. After a confirmed purchase, run the internet-unplugged acceptance test and record measured hub W and camera battery drain.
+
 ## Security cameras — 2026-12-22 (active; current checkpoint)
 
 [USER-CONFIRMED REQUIREMENTS] Up to 2 cameras (garage door; front door + backyard gate, ~10 ft apart, possibly one camera), rental (adhesive/clamp preferred, drilling possible), mounted outdoors under a covered eave, blackout-capable on battery/power bank, no subscription, budget $100-250 one-time, 41-day runtime target matching water reserve. Must-have: person/motion alerts inside the house with internet down, plus person/motion-triggered clips. Everything else is bonus. Always-on local DIY box (Pi/mini PC) acceptable. Existing: two eufy Indoor Cam E30 (T8417), both same model. Power: 200 W solar charging a "2000" power station (Wh vs W rating to verify). Door light is motion-activated.

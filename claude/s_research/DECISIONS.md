@@ -1,5 +1,28 @@
 # Decisions
 
+## 2026-12-27 — Security cameras: two-camera Reolink kit with a dedicated power bank (proposal)
+
+Status: two cameras, lease mounting and the spare laptop are `[USER-CONFIRMED 2026-12-27]`. Device choice is a `[RESEARCHER PROPOSAL]`; nothing purchased.
+
+Decision proposed: replace the one-camera proposal with the Reolink kit (Home Hub Mini + 2 × Argus 3 Pro + 2 solar panels, $186.99–219.99). Power the hub from a dedicated 245–288 Wh LiFePO4 station's 12 V DC output with pass-through charging. Keep the hub siren as the survival-critical alarm. Home Assistant on the spare laptop is an optional silent phone-alert layer.
+
+Rationale/alternatives:
+- The kit delivers two cameras for about the earlier one-camera price, within budget.
+- The 5 W hub assumption gives 133 Wh/day, which is 24% of January's average output from the shared 200 W panel.
+- A laptop plus router adds ~534 Wh/day, so phone alerts depend on hub-Wi-Fi operation without the router.
+
+Next/revisit: Hooman verifies Mini AP mode with Reolink. Then run the return-window test in /Users/ana.rodrigues/Desktop/hooman/hs_scripts/claude/s_research/research/security_cameras/SUMMARY.md and replace the assumed hub watts with the measured value.
+
+## 2026-12-27 — Security cameras: local alarm path before camera choice
+
+Status: requirements `[USER-CONFIRMED 2026-12-22]`; device choice is a `[RESEARCHER PROPOSAL]`; nothing purchased.
+
+Decision proposed: one Reolink Argus 3 Pro (battery + solar) plus a Reolink Home Hub Mini indoors. The hub's local siren provides the in-house person alarm with internet down; clips go to hub and camera microSD. Keep the eufy E30s indoors. A second camera, Home Assistant Local Push or E30 + Frigate are later upgrades.
+
+Rationale/alternatives: vendor phone pushes fail without internet, so the deciding factor is a local alert path. The Reolink hub documents offline operation, a camera-to-hub AP mode and a siren filtered by detection type; estimated load is ~133 Wh/day. E30 + router + Frigate server is estimated at ~667 Wh/day, exceeds average January 200 W solar, and is indoor-rated. Tapo hub camera triggers appear cloud-dependent; eufy SoloCam/Wyze/Blink/Ring lack an offline in-house alert.
+
+Next/revisit: Hooman confirms the power-station Wh and DC port, lease mounting, and the one- versus two-camera sightline. After any purchase, run the internet-unplugged acceptance test in /Users/ana.rodrigues/Desktop/hooman/hs_scripts/claude/s_research/research/security_cameras/SUMMARY.md.
+
 ## 2026-11-17 — Response mapping and availability-based priorities
 
 Status: `[USER-AUTHORIZED DOCUMENT ADDITION COMPLETE]`; clinical options and P1/P2/P3 are `[RESEARCHER PROPOSALS]`.
