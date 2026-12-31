@@ -3,6 +3,47 @@
 **Last updated:** 2026-11-12
 **Status:** Portfolio implementation and targeted sleeve reviews in progress
 
+## SESSION HANDOFF — 2026-12-30 evening (read first in the next session)
+
+**State:** all research is committed (`84fc4c19`, `0494cf98`). The Dec 30 /fin-check brief has been delivered to Hooman.
+- Brief (local, not in git): `/Users/ana.rodrigues/.local/share/fin-check/20261230_daily_review/SUMMARY.md`
+- Raw data: `/Users/ana.rodrigues/.local/share/fin-check/20261230_daily_review/20261230T213256Z/full.txt`
+
+**Dec 30 recommendations given to Hooman.** He has not confirmed any fills. ASK before recording any trade.
+- SELL SHOP.TO 20 sh (QT RRSP; +$1,052, +42.6%). STRONG: standing sell-when-profitable rule.
+- BUY COP.U.TO 84 sh, limit ≤ US$9.75 (QT Cash). Alternative: COP.UN.TO, about C$13.35 (ASSUMED FX). SCOP on NYSE Arca is the same trust.
+  - Hooman saw a bid of 9.65 and an ask of 10.25 after the TSX close.
+  - Advice: don't pay the ask. Place a limit order during regular hours after the open; no market orders.
+- BUY VST 12 sh (gate $152; Dec 30 close $142.48), plus a GTC order for 13 sh at $140. He tried in Ameritrade at about 8pm ET and it would not accept the order.
+  - Likely the market was closed; I advised a day limit order for Dec 31.
+  - If he reports a specific error, check for an account restriction or unsettled cash.
+- Optional: CEG 4 sh (gate $281). Optional: harvest the SLVR loss in Ameritrade before Dec 31 (−$1,149; conflicts with Soloway's January silver call).
+- WPM trim deferred. Proposal: trim toward 82 sh on WPM ≥ $145 or by 2027-01-31.
+
+**Next session, first steps:**
+1. Ask Hooman which Dec 30/31 orders filled (SHOP.TO, COP.U, VST, CEG, SLVR). Back up the sheet, record the fills in FR_Portfolio, and verify.
+2. Re-price the stale physical-gold row: the sheet uses $4,132/oz vs GC ≈ $3,532, overstating the total by about $9.5k. This is P7 and needs Hooman's approval.
+3. On 2027-01-15, grade Soloway's calls in the `research/analyst_tracking/SUMMARY.md` §8 ledger. That includes the new 12-30 silver ≥ $50 call (deadline 2027-02-15) and the gold $3,530 line (deadline 2027-01-31).
+4. Still open:
+   - silver/plat trim size;
+   - which Questrade sub-account holds BEP.TO (TBC);
+   - the cash cell;
+   - the nat_gas target (sheet 1% vs held 2.8%; Hooman: stop buying UNG);
+   - XOM vs CNQ;
+   - proposals P3–P8.
+
+**Tooling gotchas (this Mac):**
+- `~/.claude/scripts/fin_check.py` hard-codes `~/hs_scripts/...`, which does not exist here. Use the path-patched copy
+  `/tmp/fin_check_local.py` (it may be wiped). To recreate it, change HOLDINGS_JSON and PROJECT_DIR to
+  `/Users/ana.rodrigues/Desktop/hooman/hs_scripts/...`, then run:
+  `cd /tmp && uv run -q --with yfinance --with pandas --with gspread --with google-auth python3 /tmp/fin_check_local.py`.
+  A permanent fix has not been offered yet; offer it.
+- Soloway transcripts: `uv run -q --with yt-dlp --with youtube-transcript-api python3 ~/.claude/scripts/soloway_gameplan.py --n 1`.
+- DuckDuckGo news is blocked by a captcha; use web_search.
+- Holdings and buy-list viewer (local, not in git): `/Users/ana.rodrigues/.local/share/fin-check/20261229_holdings_peak_review/build.py`.
+  - BUY_LIST: COPX 56, COP-U.TO 9.75, FCX 48, LUN.TO 24.5, LYSDY 10.25, VNP.TO 32, plus the earlier names.
+  - Re-run it to refresh `viewer.html`.
+
 ## Critical minerals (approved) and Indonesia nickel research — 2026-12-30
 
 - [x] P1 approved by Hooman (logged in `DECISIONS.md` 2026-12-30).

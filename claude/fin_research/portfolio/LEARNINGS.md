@@ -6,6 +6,16 @@ Rules: every learning gets a source or date, a confidence mark (VERIFIED / ASSUM
 
 ---
 
+## Execution: TSX dual-currency tickers and after-hours spreads — 2026-12-30
+
+- **VERIFIED (Sprott fund page):** Sprott Physical Copper Trust trades as COP.U (TSX, US$), COP.UN (TSX, C$) and
+  SCOP (NYSE Arca). In Questrade these appear as COP.U.TO and COP.UN.TO (ASSUMED naming). Always state the
+  currency line and the ticker when giving a gate.
+- **VERIFIED (Hooman's quote, 2026-12-30):** after the TSX close, the COP.U.TO quote was 9.65 bid / 10.25 ask (a 6% spread).
+  Thin closed-end trusts need limit orders during regular hours. Never recommend market orders on them.
+- **ASSUMED:** Ameritrade (now Schwab) would not accept a VST order at about 8pm ET because both the regular and after-hours
+  sessions were over. Overnight 24/5 trading needs an opt-in. Give order instructions with day-limit timing.
+
 ## Screening: apply Hooman's health test to every name, with no silent exceptions — 2026-12-30
 
 - **VERIFIED (Hooman, 2026-12-30):** "why is NEO there eventhough its not passing quality risk? re-evaluate the names
