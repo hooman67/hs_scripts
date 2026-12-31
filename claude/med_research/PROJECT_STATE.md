@@ -327,3 +327,8 @@ external facts (Hooman's hematologist, titer results, BAL) are in.
   tamper→RFE chain of custody; validity = entire pendency for forms signed on/after Nov 1 2023
   (no fixed expiry, 60-day pre-filing signature rule removed); edition 01/20/25 mandatory,
   requirements frozen at signature date.
+
+## Side task pointer (2026-12-30): au pair search
+
+- Not part of the vaccine research. Full handoff (kept outside the repo; contains third-party personal data):
+  `/Users/ana.rodrigues/Desktop/au_pair_work/HANDOFF.md`
